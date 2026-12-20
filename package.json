@@ -1,0 +1,17 @@
+{
+  "name": "webhook-signature-verifier",
+  "version": "0.1.0",
+  "description": "Verify Stripe-style webhook signatures: HMAC-SHA256, timestamp tolerance, secret rotation",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test dist/test/*.test.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0"
+  },
+  "license": "MIT"
+}
